@@ -3,6 +3,10 @@
 I'm passionate about cybersecurity and love tackling complex challenges through hands-on projects. From vulnerability management to threat detection, these projects allow me to dive deep into the ever-evolving landscape of cybersecurity. Please feel free to check them out and see the work I’ve put into enhancing security operations and processes!
 
 
+## 🛡️ Incident Response & DFIR
+
+- **[Honeypot Compromise Investigation (Microsoft Sentinel + Defender for Endpoint)](https://github.com/sidi-o/Sidi-Honeypot-Investigation)**: RDP compromise and MySQL extortion attempt on an exposed Azure honeypot. Incident report, DFIR pre/post-breach comparison, KQL hunting queries and a review of the deployed detection rules.
+
 ## ⚠️ Vulnerability Management Projects
 
 - **[Vulnerability Management Program Implementation](https://github.com/sidi-o/Vulnerability-management-program)**
